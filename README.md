@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0495-teemo-attacking) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0713-subarray-product-less-than-k) |
 | [0877-stone-game](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0904-fruit-into-baskets) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0258-add-digits) |
 | [0495-teemo-attacking](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0495-teemo-attacking) |
+| [0682-baseball-game](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0682-baseball-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/Shourya082007/LeetCode-Problems/tree/master/3477-fruits-into-baskets-ii) |
 ## Ordered Set
 |  |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/Shourya082007/LeetCode-Problems/tree/master/0682-baseball-game) |
 ## Memoization
 |  |
 | ------- |
